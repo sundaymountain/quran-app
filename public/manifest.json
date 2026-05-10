@@ -1,0 +1,23 @@
+{
+  "name": "Quran PWA Madinah Mushaf",
+  "short_name": "Quran",
+  "description": "A beautiful, responsive Quran Progressive Web App featuring the authentic Madinah Mushaf layout.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fdfbf7",
+  "theme_color": "#166534",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

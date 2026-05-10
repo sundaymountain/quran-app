@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --mushaf-bg: #fdfbf7;
+    --mushaf-text: #2d2a26;
+  }
+
+  /* Optional Dark Mode Implementation for later */
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --mushaf-bg: #1a1a1a;
+      --mushaf-text: #e5e5e5;
+    }
+  }
+
+  body {
+    background-color: var(--mushaf-bg);
+    color: var(--mushaf-text);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom scrollbar for webkit */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
